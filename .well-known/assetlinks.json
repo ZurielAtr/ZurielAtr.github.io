@@ -1,0 +1,13 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.kilometro.trivia",
+    "sha256_cert_fingerprints": [
+      "AB:6C:8E:80:F5:77:33:2D:72:07:36:14:DD:84:F1:5F:76:16:2C:AC:B6:7D:D8:41:20:B8:97:0A:AD:94:F4:C7",
+      "02:34:39:42:3F:F9:B2:9B:A7:30:70:3B:C1:57:A4:A3:A0:C9:D1:78:F6:BD:00:56:88:74:84:D2:F7:E7:6A:FA",
+      "52:C3:91:CC:55:EB:AC:46:17:06:9D:49:45:DD:C7:BC:88:59:BE:CC:B6:12:0A:CD:D5:99:1F:70:98:7D:1B:47",
+      "2B:4A:95:14:6C:78:05:63:3E:11:B6:63:EB:B6:92:17:55:E1:54:07:ED:9A:6E:72:03:EB:99:69:8E:15:B9:86"
+    ]
+  }
+}]
